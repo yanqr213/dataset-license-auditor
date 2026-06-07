@@ -1,0 +1,4 @@
+dataset_id,name,license,source_url,intended_use,commercial_use,redistribution,attribution_present,owner,team,project,notes
+open_text_v1,Open Text Sample,CC-BY-4.0,https://datasets.local/open-text,training,true,false,true,Ada,platform,assistant-eval,Attribution file stored with release.
+research_faces,Research Faces,Research-Only,https://datasets.local/research-faces,model evaluation,true,false,false,Grace,vision,face-benchmark,Commercial use should fail.
+unknown_clicks,Legacy Click Logs,Unknown,,analytics,false,true,false,,growth,ads-lab,Source review pending.

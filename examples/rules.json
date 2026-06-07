@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "allowed_licenses": [
+    "MIT",
+    "Apache-2.0",
+    "BSD-3-Clause",
+    "CC-BY-4.0",
+    "CC0-1.0"
+  ],
+  "denied_licenses": [
+    "GPL-3.0",
+    "AGPL-3.0",
+    "CC-BY-NC-4.0",
+    "Research-Only",
+    "Proprietary",
+    "Unknown"
+  ],
+  "license_aliases": {
+    "apache 2": "Apache-2.0",
+    "cc by 4.0": "CC-BY-4.0",
+    "public domain": "CC0-1.0"
+  },
+  "policies": {
+    "require_source_url": true,
+    "require_attribution_for": [
+      "CC-BY-4.0"
+    ],
+    "commercial_denied": [
+      "CC-BY-NC-4.0",
+      "Research-Only",
+      "Proprietary"
+    ],
+    "redistribution_denied": [
+      "Research-Only",
+      "Proprietary",
+      "Unknown"
+    ]
+  },
+  "thresholds": {
+    "warn": 25,
+    "fail": 60
+  }
+}
